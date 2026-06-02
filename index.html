@@ -1,0 +1,347 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Utkarsh Ranjan | Senior Full-Stack Engineer</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <header>
+      <nav class="nav-container">
+        <div class="logo">&lt;UR /&gt;</div>
+        <ul class="nav-links-wrapper">
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <a href="mailto:utkarshsingh.3008@gmail.com" class="btn-talk"
+          >Let's Talk</a
+        >
+      </nav>
+    </header>
+
+    <section id="about" class="hero-section">
+      <div class="hero-container">
+        <div class="hero-content">
+          <span class="hello-tag">— HELLO, I'M</span>
+          <h1>Utkarsh Ranjan</h1>
+          <p class="hero-subtitle">
+            Senior Full-Stack Engineer with 8+ years crafting performant,
+            scalable, and secure applications. Passionate about ecosystem
+            architecture, real-time data streaming, and advanced AI agent
+            developer workflows.
+          </p>
+
+          <div class="hero-stats">
+            <div class="stat-item">
+              <h2>8+</h2>
+              <p>YEARS EXP</p>
+            </div>
+            <div class="stat-item">
+              <h2>25+</h2>
+              <p>PROJECTS</p>
+            </div>
+            <div class="stat-item">
+              <h2>1.5K</h2>
+              <p>GIT COMMITS</p>
+            </div>
+            <div class="stat-item">
+              <h2>30+</h2>
+              <p>REPOS</p>
+            </div>
+          </div>
+
+          <div class="hero-btns">
+            <a href="#projects" class="btn-primary-custom">View Projects</a>
+            <a
+              href="https://github.com"
+              target="_blank"
+              class="btn-outline-custom"
+              ><i class="fab fa-github"></i> GitHub Profile</a
+            >
+          </div>
+        </div>
+
+        <div class="hero-avatar-zone">
+          <div class="orbit">
+            <div class="orbit-dot"></div>
+            <div class="orbit-dot"></div>
+            <div class="orbit-dot"></div>
+            <div class="orbit-dot"></div>
+            <div class="avatar-inner">
+              <div class="code-avatar-icon">
+                <span>0101</span>
+                <span>💻</span>
+                <span>1010</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">EXPERTISE</span>
+          <h2>Skills & Technologies</h2>
+          <p>
+            Technologies I work with daily to build modern web applications.
+          </p>
+
+          <div class="tab-btns">
+            <button class="tab-btn active" data-filter="all">All</button>
+            <button class="tab-btn" data-filter="frontend">Frontend</button>
+            <button class="tab-btn" data-filter="tools-backend">
+              Tools & Backend
+            </button>
+            <button class="tab-btn" data-filter="ai-workflows">
+              AI Workflows
+            </button>
+          </div>
+        </div>
+
+        <div class="skill-grid" id="skillGrid">
+          <div class="skill-card" data-category="frontend">
+            <i class="fab fa-react skill-icon" style="color: #61dafb"></i>
+            <h4 class="skill-name">React</h4>
+            <span class="skill-level">EXPERT</span>
+          </div>
+          <div class="skill-card" data-category="frontend">
+            <i class="fab fa-js skill-icon" style="color: #f7df1e"></i>
+            <h4 class="skill-name">TypeScript</h4>
+            <span class="skill-level">EXPERT</span>
+          </div>
+          <div class="skill-card" data-category="frontend">
+            <i class="fas fa-layer-group skill-icon" style="color: #ffffff"></i>
+            <h4 class="skill-name">Next.js</h4>
+            <span class="skill-level">EXPERT</span>
+          </div>
+          <div class="skill-card" data-category="frontend">
+            <i class="fab fa-angular skill-icon" style="color: #dd0031"></i>
+            <h4 class="skill-name">Angular</h4>
+            <span class="skill-level">EXPERT</span>
+          </div>
+          <div class="skill-card" data-category="tools-backend">
+            <i class="fab fa-python skill-icon" style="color: #3776ab"></i>
+            <h4 class="skill-name">Python</h4>
+            <span class="skill-level">ADVANCED</span>
+          </div>
+          <div class="skill-card" data-category="frontend">
+            <i class="fab fa-css3-alt skill-icon" style="color: #38bdf8"></i>
+            <h4 class="skill-name">Tailwind CSS</h4>
+            <span class="skill-level">EXPERT</span>
+          </div>
+          <div class="skill-card" data-category="tools-backend">
+            <i class="fab fa-jira skill-icon" style="color: #0052cc"></i>
+            <h4 class="skill-name">Jira Tooling</h4>
+            <span class="skill-level">EXPERT</span>
+          </div>
+          <div class="skill-card" data-category="ai-workflows">
+            <i class="fas fa-brain skill-icon" style="color: #a855f7"></i>
+            <h4 class="skill-name">Claude / Copilot</h4>
+            <span class="skill-level">ADVANCED</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" style="background: var(--bg-card)">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">PORTFOLIO</span>
+          <h2>Featured Projects</h2>
+          <p>A selection of projects I've built and contributed to.</p>
+        </div>
+
+        <div class="row-g-4" id="projectGrid">
+          <div class="project-card-wrapper active-neon">
+            <div class="project-tags">
+              <span>React</span><span>TypeScript</span><span>Azure HPC</span>
+            </div>
+            <div class="project-body">
+              <h3>DataLab HPC</h3>
+              <p>
+                An Azure-like File Management System built for over 1,000 active
+                cluster computing users. Optimized state rendering loops to
+                accelerate bulk nested operations workflows by 25%.
+              </p>
+              <div class="project-links">
+                <a href="#" class="link-live"
+                  ><i class="fas fa-bolt"></i> Live Demo</a
+                >
+                <a href="#" class="link-github"
+                  ><i class="fab fa-github"></i> GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="project-card-wrapper">
+            <div class="project-tags">
+              <span>Angular</span><span>Ionic</span><span>LMS Core</span>
+            </div>
+            <div class="project-body">
+              <h3>Budbeed eReader</h3>
+              <p>
+                Feature-rich LMS built to process clean web viewing engine
+                optimization protocols for fluid mobile text parsing. Dropped
+                initial interactive frame load latency structures down by
+                roughly 50%.
+              </p>
+              <div class="project-links">
+                <a href="#" class="link-live"
+                  ><i class="fas fa-bolt"></i> Live Demo</a
+                >
+                <a href="#" class="link-github"
+                  ><i class="fab fa-github"></i> GitHub</a
+                >
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">CAREER</span>
+          <h2>Work Experience</h2>
+          <p>
+            My professional journey in frontend and full-stack architecture
+            development.
+          </p>
+        </div>
+
+        <div class="exp-timeline">
+          <div class="exp-item">
+            <span class="exp-date">2025 - PRESENT</span>
+            <h3>Senior Frontend Developer 3</h3>
+            <div class="exp-company">Goldman Sachs (via Inrhythm)</div>
+            <p>
+              Leading development architectures for robust institutional asset
+              trade processing dashboards. Implemented structural automated
+              coverage benchmarks across global functional scopes.
+            </p>
+          </div>
+          <div class="exp-item">
+            <span class="exp-date">2022 - 2025</span>
+            <h3>Lead Software Development Engineer</h3>
+            <div class="exp-company">Capgemini</div>
+            <p>
+              Architected file storage abstraction panels serving deep nested
+              enterprise files matrices efficiently across cluster
+              infrastructures seamlessly.
+            </p>
+          </div>
+          <div class="exp-item">
+            <span class="exp-date">2018 - 2022</span>
+            <h3>Senior Software Engineer</h3>
+            <div class="exp-company">Dew Solutions</div>
+            <p>
+              Designed and launched customizable reader mechanisms, optimizing
+              offline state integration to reduce asset load times by 50%.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="container">
+        <div class="section-header">
+          <span class="section-tag">LET'S CONNECT</span>
+          <h2>Get In Touch</h2>
+          <p>
+            Feel free to reach out for collaborations, opportunities, or just to
+            say hi.
+          </p>
+        </div>
+
+        <div class="contact-grid">
+          <a href="tel:+918340295668" class="contact-card">
+            <div class="contact-icon-wrapper">
+              <i class="fas fa-phone-alt"></i>
+            </div>
+            <h4>Phone</h4>
+            <p>+91 83402 95668</p>
+          </a>
+
+          <a href="mailto:utkarshsingh.3008@gmail.com" class="contact-card">
+            <div class="contact-icon-wrapper">
+              <i class="fas fa-envelope"></i>
+            </div>
+            <h4>Email</h4>
+            <p>utkarshsingh.3008@gmail.com</p>
+          </a>
+
+          <a
+            href="https://linkedin.com/in/"
+            target="_blank"
+            class="contact-card"
+          >
+            <div class="contact-icon-wrapper">
+              <i class="fab fa-linkedin-in"></i>
+            </div>
+            <h4>LinkedIn</h4>
+            <p>Professional Profile</p>
+          </a>
+
+          <a href="https://github.com/" target="_blank" class="contact-card">
+            <div class="contact-icon-wrapper">
+              <i class="fab fa-github"></i>
+            </div>
+            <h4>GitHub</h4>
+            <p>Code & Repositories</p>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <footer>
+      <div class="container">
+        <p>
+          &copy; 2026 Utkarsh Ranjan. Built using verified high-performance code
+          practices.
+        </p>
+      </div>
+    </footer>
+
+    <script>
+      document.addEventListener('DOMContentLoaded', () => {
+        const filterButtons = document.querySelectorAll('.tab-btn')
+        const skillCards = document.querySelectorAll('.skill-card')
+
+        filterButtons.forEach((button) => {
+          button.addEventListener('click', () => {
+            // 1. Update active button styles
+            filterButtons.forEach((btn) => btn.classList.remove('active'))
+            button.classList.add('active')
+
+            // 2. Get the filter category
+            const selectedFilter = button.getAttribute('data-filter')
+
+            // 3. Instantly apply or remove the 'hide' class
+            skillCards.forEach((card) => {
+              const cardCategory = card.getAttribute('data-category')
+
+              if (selectedFilter === 'all' || cardCategory === selectedFilter) {
+                card.classList.remove('hide')
+              } else {
+                card.classList.add('hide')
+              }
+            })
+          })
+        })
+      })
+    </script>
+  </body>
+</html>
